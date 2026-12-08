@@ -1,0 +1,14 @@
+# Cloudflare に公開しないファイル（書き方は .gitignore と同じ）
+.git
+.github
+.claude
+.wrangler
+.gitignore
+.assetsignore
+.DS_Store
+Thumbs.db
+node_modules
+*.log
+scripts
+README.md
+wrangler.jsonc

@@ -1,0 +1,9 @@
+{
+  // Cloudflare Workers（静的アセットのみ）の設定
+  "name": "reversi",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    // リポジトリ直下をそのまま公開する。公開しないファイルは .assetsignore に書く
+    "directory": "."
+  }
+}

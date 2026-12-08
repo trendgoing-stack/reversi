@@ -11,7 +11,7 @@
  * パスはすべて「この sw.js が置かれている場所」からの相対で解決するので、
  * GitHub Pages のサブパス配信（/reversi/）でもそのまま動く。
  */
-const VERSION = '1.0.2'
+const VERSION = '1.0.3'
 const CACHE_PREFIX = 'reversi-'
 const CACHE_NAME = `${CACHE_PREFIX}v${VERSION}`
 
@@ -68,10 +68,12 @@ self.addEventListener('fetch', (event) => {
   event.respondWith(
     (async () => {
       const cache = await caches.open(CACHE_NAME)
-      // ページの表示は常にキャッシュ済みの index.html を返す
+      // ページの表示は常にキャッシュ済みのトップページを返す。
+      // './index.html' は使わない：Cloudflare は /index.html を / へリダイレクトするため、
+      // その応答をページ表示に返すとブラウザがエラーにする
       const cached =
         request.mode === 'navigate'
-          ? await cache.match('./index.html')
+          ? await cache.match('./')
           : await cache.match(request, { ignoreSearch: true })
       if (cached) return cached
       return fetch(request)
