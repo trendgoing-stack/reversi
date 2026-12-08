@@ -3,7 +3,7 @@
 AIと対戦できるリバーシ（オセロ）のWebアプリです。
 AIの強さは「入門」から「十段」までの11段階。最善手を教えてくれるアシストや、盤面の解説もついているので、遊びながら上達できます。
 
-**▶ アプリを開く: https://trendgoing-stack.github.io/reversi/**
+**▶ アプリを開く: https://reversi.trend-going.workers.dev/**
 
 登録やログインは不要です。無料で使えます。
 
